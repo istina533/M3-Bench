@@ -46,17 +46,18 @@
     if (sampleState.revealed) {
       const answer = isMT ? q.answer_text : `${q.answer_label}. ${q.options.find(o => o.label === q.answer_label)?.value || q.answer_text || ''}`;
       const heading = sampleState.selected ? (sampleState.selected === q.answer_label ? 'Correct — reference answer' : 'Reference answer') : 'Reference answer';
-      $('#answer-reveal').innerHTML = `<strong>${heading}</strong>${text(answer)}`;
+      $('#answer-reveal').innerHTML = `<strong>${heading}</strong>${text(answer)}${q.answer_explanation ? `<p class="answer-evidence">${text(q.answer_explanation)}</p>` : ''}`;
     }
-    $('#sample-id').textContent = `${isMT ? 'Session' : 'Sample'}: ${ex.id || ex.conversation_id}`;
+    $('#sample-id').textContent = `${ex.website_adaptation ? 'Reviewed adaptation of session' : isMT ? 'Session' : 'Sample'}: ${ex.id || ex.conversation_id}`;
   }
   function renderExample() { renderImages(); renderQuestion(); }
-  function resetExample() { Object.assign(sampleState, { image:0, turn:0, selected:null, revealed:false }); renderExample(); }
+  function focusTurnImage() { const ex = currentExample(); if (ex.kind === 'mt') sampleState.image = ex.turns[sampleState.turn].image_index ?? 0; }
+  function resetExample() { Object.assign(sampleState, { image:0, turn:0, selected:null, revealed:false }); focusTurnImage(); renderExample(); }
   $$('[data-domain]').forEach(b => b.addEventListener('click', () => { sampleState.domain = b.dataset.domain; $$('[data-domain]').forEach(x => x.setAttribute('aria-pressed',String(x === b))); resetExample(); }));
   $('#example-kind').addEventListener('change', e => { sampleState.kind = e.target.value; resetExample(); });
   $('#reveal-answer').addEventListener('click', () => { sampleState.revealed = true; renderQuestion(); });
   $('#sample-image-button').addEventListener('click', () => zoom($('#sample-image').src, $('#sample-image').alt));
-  for (const [selector, delta] of [['#prev-turn',-1],['#next-turn',1]]) $(selector).addEventListener('click', () => { sampleState.turn += delta; sampleState.selected = null; sampleState.revealed = false; renderQuestion(); });
+  for (const [selector, delta] of [['#prev-turn',-1],['#next-turn',1]]) $(selector).addEventListener('click', () => { sampleState.turn += delta; sampleState.selected = null; sampleState.revealed = false; focusTurnImage(); renderExample(); });
   renderExample();
 
   const comparisons = [
