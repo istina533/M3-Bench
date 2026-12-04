@@ -2,41 +2,73 @@
   "paper": "M3_benchmark_AAAI.zip / anonymous-submission-latex-2026.tex",
   "dataset_revision": "dac1a7a1669ca4faefe9b57bdbc2a363732f1f36",
   "image_mapping": {
-    "images/10. Mechanical Housing Plate_page_1.png": "assets/samples/a3dfef7244f802.webp",
-    "images/10. Mechanical Housing Plate_page_2.png": "assets/samples/d41be1ff1207cb.webp",
-    "images/10. Mechanical Housing Plate_page_3.png": "assets/samples/3773e96fc9ee50.webp",
-    "images/10. Mechanical Housing Plate_page_4.png": "assets/samples/f94184b93000c2.webp",
-    "images/13.Angle Globe Valve_page_4.png": "assets/samples/0f74cf715078c5.webp",
-    "images/13.Angle Globe Valve_page_5.png": "assets/samples/455e2c1e01f40e.webp",
-    "images/13.Angle Globe Valve_page_6.png": "assets/samples/2ea27da8855343.webp",
-    "images/13.Angle Globe Valve_page_7.png": "assets/samples/15786ddccc2a94.webp",
-    "images/24.BRACKET-MOUNTED CAM FOLLOWER_page_4.png": "assets/samples/a94d86da706f10.webp",
-    "images/Chair_tobias_page_4.png": "assets/samples/c21ca51f0b4ebd.webp",
     "images/Desk_flisat_page_3.png": "assets/samples/a882623f36b80d.webp",
+    "images/Chair_tobias_page_4.png": "assets/samples/c21ca51f0b4ebd.webp",
+    "images/Misc_vesken_page_2.png": "assets/samples/2c93fb2de1da98.webp",
+    "images/Misc_vesken_page_3.png": "assets/samples/e866c4161b6f50.webp",
+    "images/Misc_vesken_page_4.png": "assets/samples/85e37dddda727f.webp",
     "images/LEGO_31124_page_8.png": "assets/samples/5f1e9f09fe3b51.webp",
     "images/LEGO_31124_page_9.png": "assets/samples/4226f12d55f883.webp",
-    "images/LEGO_42132_page_26.png": "assets/samples/f5bdefb2b3b705.webp",
+    "images/LEGO_42136_page_10.png": "assets/samples/089cbbc7e2a3b7.webp",
     "images/LEGO_42132_page_3.png": "assets/samples/0a9130fc0690e1.webp",
+    "images/LEGO_42132_page_7.png": "assets/samples/49163f3906257c.webp",
+    "images/LEGO_42132_page_26.png": "assets/samples/f5bdefb2b3b705.webp",
     "images/LEGO_42132_page_33.png": "assets/samples/a6f7df021e06be.webp",
     "images/LEGO_42132_page_34.png": "assets/samples/25169821bcc1e5.webp",
     "images/LEGO_42132_page_56.png": "assets/samples/36f06aba216d30.webp",
     "images/LEGO_42132_page_57.png": "assets/samples/99499b5a201b27.webp",
     "images/LEGO_42132_page_63.png": "assets/samples/08ce7b0d0b7773.webp",
-    "images/LEGO_42132_page_7.png": "assets/samples/49163f3906257c.webp",
-    "images/LEGO_42136_page_10.png": "assets/samples/089cbbc7e2a3b7.webp",
-    "images/Misc_vesken_page_2.png": "assets/samples/2c93fb2de1da98.webp",
-    "images/Misc_vesken_page_3.png": "assets/samples/e866c4161b6f50.webp",
-    "images/Misc_vesken_page_4.png": "assets/samples/85e37dddda727f.webp"
+    "images/13.Angle Globe Valve_page_4.png": "assets/samples/0f74cf715078c5.webp",
+    "images/13.Angle Globe Valve_page_5.png": "assets/samples/455e2c1e01f40e.webp",
+    "images/13.Angle Globe Valve_page_6.png": "assets/samples/2ea27da8855343.webp",
+    "images/13.Angle Globe Valve_page_7.png": "assets/samples/15786ddccc2a94.webp",
+    "images/24.BRACKET-MOUNTED CAM FOLLOWER_page_4.png": "assets/samples/a94d86da706f10.webp",
+    "images/10. Mechanical Housing Plate_page_1.png": "assets/samples/a3dfef7244f802.webp",
+    "images/10. Mechanical Housing Plate_page_2.png": "assets/samples/d41be1ff1207cb.webp",
+    "images/10. Mechanical Housing Plate_page_3.png": "assets/samples/3773e96fc9ee50.webp",
+    "images/10. Mechanical Housing Plate_page_4.png": "assets/samples/f94184b93000c2.webp",
+    "images/LEGO_60329_page_35.png": "assets/samples/dd7fb3a2e7082a.webp"
   },
   "example_ids": [
-    "2b960e6692924c249f79473d7c338e2f",
+    "f90891266d0d453ca9cd835385f588c7",
     "UA_6a4cce5a6b054da1b134c6166b74cf4d",
     "MC_IKEA_054",
-    "ff18e51100e64a80962f330e70758925",
-    "UA_1dd617f2803d40469fc17844b94a1476",
+    "803098b1bc88447f8098bce8242bfe5e",
+    "UA_a72d1aac42ed41c280ef02909e3adf79",
     "MC_LEGO_002",
     "da03bc28d2f94a088e496098b34f3706",
     "UA_92f39841f56e4f23bbf020a66184778c",
     "MC_Industrial_024"
-  ]
+  ],
+  "website_review": {
+    "date": "2026-12-04",
+    "scope": "All 6 single-turn questions and all 18 turns in the three website conversations visually checked against the supplied manual images.",
+    "single_turn": "Verbatim dataset question, options and answer; website explanations added.",
+    "multi_turn": "Reviewed website adaptations, explicitly labeled in the explorer. Original released annotations and paper results are unchanged.",
+    "adapted_sessions": [
+      {
+        "source_session": "MC_IKEA_054",
+        "source_images": [
+          "images/Misc_vesken_page_2.png",
+          "images/Misc_vesken_page_3.png",
+          "images/Misc_vesken_page_4.png"
+        ]
+      },
+      {
+        "source_session": "MC_LEGO_002",
+        "source_images": [
+          "images/LEGO_42132_page_56.png",
+          "images/LEGO_42132_page_57.png"
+        ]
+      },
+      {
+        "source_session": "MC_Industrial_024",
+        "source_images": [
+          "images/10. Mechanical Housing Plate_page_2.png",
+          "images/10. Mechanical Housing Plate_page_3.png",
+          "images/10. Mechanical Housing Plate_page_4.png"
+        ]
+      }
+    ]
+  }
 }
