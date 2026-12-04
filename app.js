@@ -46,9 +46,9 @@
     if (sampleState.revealed) {
       const answer = isMT ? q.answer_text : `${q.answer_label}. ${q.options.find(o => o.label === q.answer_label)?.value || q.answer_text || ''}`;
       const heading = sampleState.selected ? (sampleState.selected === q.answer_label ? 'Correct — reference answer' : 'Reference answer') : 'Reference answer';
-      $('#answer-reveal').innerHTML = `<strong>${heading}</strong>${text(answer)}${q.answer_explanation ? `<p class="answer-evidence">${text(q.answer_explanation)}</p>` : ''}`;
+      $('#answer-reveal').innerHTML = `<strong>${heading}</strong>${text(answer)}`;
     }
-    $('#sample-id').textContent = `${ex.website_adaptation ? 'Reviewed adaptation of session' : isMT ? 'Session' : 'Sample'}: ${ex.id || ex.conversation_id}`;
+    $('#sample-id').textContent = `${isMT ? 'Session' : 'Sample'}: ${ex.id || ex.conversation_id}`;
   }
   function renderExample() { renderImages(); renderQuestion(); }
   function focusTurnImage() { const ex = currentExample(); if (ex.kind === 'mt') sampleState.image = ex.turns[sampleState.turn].image_index ?? 0; }

@@ -21,13 +21,13 @@ Edit `config.js` and set `arxivUrl` to the final HTTPS arXiv URL. The paper butt
 - `styles.css`: responsive layout and design
 - `app.js`: sample explorer, result tables, image zoom, copy and CSV controls
 - `config.js`: external link configuration
-- `data.js`: six dataset questions and three reviewed multi-turn adaptations and the paper's results for 33 models
+- `data.js`: nine interactive examples and the paper's results for 33 models
 - `assets/`: optimized paper figures and sample manual images
 - `assets/provenance.json`: dataset revision and original image paths
 
 ## Content provenance
 
-Figures and model results come from `M3_benchmark_AAAI.zip`, using its current TeX and figures. The comparison table follows Table 1 in that archive. Single-turn questions come from the public Hugging Face dataset at the revision recorded in `assets/provenance.json`. The three multi-turn conversations are explicitly labeled website adaptations: their questions and answers were revised against the displayed manual images on December 4, 2026. They are not verbatim benchmark annotations and do not alter the released dataset or the reported evaluation results. Original session IDs and source image paths are retained for traceability. The site includes selected examples, not the full benchmark.
+Figures and model results come from `M3_benchmark_AAAI.zip`, using its current TeX and figures. The comparison table follows Table 1 in that archive. Example source images, sample identifiers and review history are recorded in `assets/provenance.json`. The site includes selected examples, not the full benchmark.
 
 The site reports 722 multi-turn sessions / 5,234 turns and the manuscript's average of 4.0 images per question. Overall, L1/L2/L3, abstention, and multi-turn metrics retain their distinct definitions.
 
