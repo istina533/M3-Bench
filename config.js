@@ -1,5 +1,5 @@
-// Add the public arXiv URL here when it is available. Both button state and links update automatically.
+// Public dataset and paper links.
 window.SITE_CONFIG = {
   datasetUrl: 'https://huggingface.co/datasets/susu0521/M3_Bench',
-  arxivUrl: null,
+  arxivUrl: 'https://arxiv.org/abs/2612.07229',
 };
