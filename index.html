@@ -106,12 +106,14 @@ image = hf_hub_download(
 )</code></pre></div></div></section>
   <section class="container protocol-section"><details class="details-panel"><summary>Evaluation protocol <span>How to read and reproduce the scores</span></summary><div class="detail-content evaluation-notes"><p><strong>Main multiple-choice.</strong> CircularEval-Strict uses four cyclic option rotations. A question passes only if the answer content is correct in every rotation.</p><p><strong>Unanswerable multiple-choice.</strong> The abstention option rotates through all five positions. Always selecting the same letter does not pass.</p><p><strong>Open-ended.</strong> GPT-5.4-nano judges responses against reference answers with scores of 0, 0.5, or 1. Use <code>evaluation_mode == "free-form"</code> to identify open-ended records.</p><p><strong>Multi-turn.</strong> CA averages turn scores. TC measures sessions where every turn is fully correct. CR measures correctness following a correct preceding turn in chained sessions. TC and CR treat only a score of 1 as correct. Chained evaluation uses the model's own answer history.</p></div></details></section>
 
-  <section id="citation" class="section container citation-section"><div class="section-heading"><div><p class="eyebrow">07 / CITE OUR WORK</p><h2>A benchmark to build on.</h2></div><p class="heading-description">If M³-Bench supports your research,<br>please cite our paper.</p></div><div class="citation-box"><div class="code-header"><span>BibTeX</span><button data-copy="bibtex-code">Copy citation</button></div><pre><code id="bibtex-code">@inproceedings{zheng2027m3bench,
-  title = {{M$^3$-Bench}: Can Vision-Language Models Read Assembly Manuals Like Humans?},
-  author = {Zheng, Qi and Zhang, Chaoran and Sun, Xingran and Xie, Qinghongbing and Sun, Yihan and Zeng, Long},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year = {2027},
-  note = {Accepted; proceedings details forthcoming}
+  <section id="citation" class="section container citation-section"><div class="section-heading"><div><p class="eyebrow">07 / CITE OUR WORK</p><h2>A benchmark to build on.</h2></div><p class="heading-description">If M³-Bench supports your research,<br>please cite our paper.</p></div><div class="citation-box"><div class="code-header"><span>BibTeX</span><button data-copy="bibtex-code">Copy citation</button></div><pre><code id="bibtex-code">@misc{zheng2026m3benchvisionlanguagemodelsread,
+      title={M$^3$-Bench: Can Vision-Language Models Read Assembly Manuals Like Humans?}, 
+      author={Qi Zheng and Chaoran Zhang and Xingran Sun and Qinghongbing Xie and Yihan Sun and Long Zeng},
+      year={2026},
+      eprint={2612.07229},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.07229}, 
 }</code></pre></div></section>
 </main>
 <footer class="site-footer"><div class="container footer-top"><a class="wordmark" href="#">M<sup>3</sup><span>-Bench</span></a><p>Understanding images. Connecting steps.</p><a href="mailto:zheng-q25@mails.tsinghua.edu.cn">Contact the authors ↗</a></div><div class="container footer-bottom"><p>Tsinghua University · AAAI 2027</p><p>QA annotations: CC BY 4.0. Manual images belong to their original publishers and are provided for non-commercial research.</p><a href="mailto:zenglong@sz.tsinghua.edu.cn">Corresponding author ↗</a></div></footer>
